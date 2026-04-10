@@ -1,0 +1,24 @@
+Mini Project Plan: Hangman Game
+CS627B Lab 7
+Team: Liam McCormack (25259012) & Dong Li (25255673)
+
+Objective:
+Create a console-based Hangman game that reads words from a file and saves high scores.
+
+Development Steps:
+1. File Setup:
+   - Create 'words.txt' containing a list of words to be guessed.
+   - Create the main Java class structure.
+
+2. Game Logic Implementation:
+   - Implement File Reading: Use BufferedReader to read words from 'words.txt' into an ArrayList.
+   - Game Loop: Select a random word and allow user input for guesses.
+   - Track State: Monitor remaining attempts (6 max) and guessed letters.
+
+3. File I/O (High Scores):
+   - Implement File Writing: Use BufferedWriter (append mode) to save player name and score to 'highscores.txt' after the game ends.
+   - Implement File Reading: Read 'highscores.txt' to display past scores to the user.
+
+4. Testing:
+   - Verify file paths are correct.
+   - Test win/loss conditions and ensure scores save correctly.
